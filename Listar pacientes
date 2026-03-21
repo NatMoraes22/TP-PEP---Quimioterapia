@@ -1,0 +1,23 @@
+void listarPacientes(Paciente pacientes[], int total) {
+
+    int i;
+
+    system("cls");
+
+    printf("===== LISTA DE PACIENTES =====\n");
+
+    if (total == 0) {
+        printf("Nenhum paciente cadastrado!\n");
+        system("pause");
+        return;
+    }
+
+    for (i = 0; i < total; i++) {
+        printf("\nCodigo: %d\n", pacientes[i].codigo);
+        printf("Nome: %s\n", pacientes[i].nome);
+        printf("Idade: %d\n", pacientes[i].idade);
+        printf("Cancer: %s\n", pacientes[i].tipoCancer);
+    }
+
+    system("pause");
+}
